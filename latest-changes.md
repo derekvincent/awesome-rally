@@ -1,2 +1,8 @@
-# Latest Changes - 2026-11-20
-**No changes detected in this build.**
+# Latest Changes - 2026-11-27
+## Section: Contents
+>### Changed:
+>**Previous**
+> - **[Rally Scoring - results, services and software](https://www.rallyscoring.com/)**  - Website with live performance rally result and rally scoring service
+>
+>**New**
+> - **[Rally Scoring - results, services and software](https://www.rallyscoring.com/)**  - 
