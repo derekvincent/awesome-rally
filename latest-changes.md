@@ -6,4 +6,3 @@
 >
 >**New**
 > - **[Rally Scoring - results, services and software](https://www.rallyscoring.com/)**  - 
-
