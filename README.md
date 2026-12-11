@@ -321,7 +321,7 @@ _Rally Training and Schools_
 
 - **[Race Lab - Ontario Rally School](https://racelab.co/)**  - 
 - **[Team O'Neil Rally School](https://teamoneil.com/)**  - Team O'Neil Rally School is the leader in loose surface driver training for rally racing, tactical mobility, off-road, winter driving & more.
-- **[Book Rally Driving Classes | Half Day to Three Day | DirtFish](https://drive.dirtfish.com/drive/drive-now/)**  - Compare DirtFish Half Day, One Day, and Three Day rally driving classes. Explore program goals, AWD and RWD options, and available booking dates.
+- **[Drive Now](https://drive.dirtfish.com/drive/drive-now/)**  - Compare Half Day, One Day, and Three Day rally driving classes at DirtFish in Snoqualmie. See pricing and browse the full calendar for available dates.
 - **[The Firm - Rally School](https://gorally.com/)**  - 
 
 ### <a id='rally-equipment'></a>Equipment, Gear & Prep Shops
