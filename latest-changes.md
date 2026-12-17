@@ -1,9 +1,9 @@
-# Latest Changes - 2026-12-11
+# Latest Changes - 2026-12-17
 ## Section: Contents
 >### Changed:
 >**Previous**
-> - **[Book Rally Driving Classes | Half Day to Three Day | DirtFish](https://drive.dirtfish.com/drive/drive-now/)**  - Compare DirtFish Half Day, One Day, and Three Day rally driving classes. Explore program goals, AWD and RWD options, and available booking dates.
+> - **[Rally of the Tall Pines](https://www.tallpinesrally.com/)** <code><img src="https://carsrally.ca/wp-content/themes/crcrally/favicon-32x32.png" alt="CARS" style="display:inline;" width="16" height="16"></code> - 
 >
 >**New**
-> - **[Drive Now](https://drive.dirtfish.com/drive/drive-now/)**  - Compare Half Day, One Day, and Three Day rally driving classes at DirtFish in Snoqualmie. See pricing and browse the full calendar for available dates.
+> - **[Rally of the Tall Pines](https://www.tallpinesrally.com/)** <code><img src="https://carsrally.ca/wp-content/themes/crcrally/favicon-32x32.png" alt="CARS" style="display:inline;" width="16" height="16"></code> - Integer posuere erat a ante venenatis dapibus posuere velit aliquet.
 
